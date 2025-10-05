@@ -1,0 +1,85 @@
+/* Estilização da seção de produtos */
+.produtos-container {
+  display: flex;
+  flex-wrap: wrap; /* Essencial para a quebra de linha */
+  justify-content: center;
+  gap: 2rem; /* Espaçamento entre os cards */
+  padding: 4rem 2rem;
+  background-color: #f8f9fa;
+  margin-top: 80px; /* Espaço para o menu fixo */
+
+  /* Limita a largura da grade em telas grandes para não esticar demais */
+  max-width: 900px; 
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Estilização individual de cada card de produto */
+.produto-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+  /* --- LÓGICA DA GRADE 2x2 --- */
+  box-sizing: border-box;
+  flex-basis: calc(50% - 1rem); /* Define a largura base de cada card */
+
+  /* Bônus: Alinha o conteúdo e o botão verticalmente */
+  display: flex;
+  flex-direction: column;
+}
+
+.produto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.produto-card img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.produto-card h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.produto-card p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1.5rem;
+  min-height: 60px;
+}
+
+.btn-orcamento {
+  display: inline-block;
+  background: var(--primary-color);
+  color: var(--white-color);
+  padding: 10px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+
+  /* Empurra o botão para a parte de baixo do card, alinhando todos */
+  margin-top: auto; 
+}
+
+.btn-orcamento:hover {
+  background-color: var(--dark-color);
+}
+
+/* --- RESPONSIVIDADE PARA CELULARES --- */
+@media (max-width: 768px) {
+  .produto-card {
+    /* Em telas menores, cada card volta a ocupar 100% da largura */
+    flex-basis: 100%;
+  }
+}

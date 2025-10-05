@@ -1,0 +1,105 @@
+/* Espaçamento inicial da página */
+main {
+    padding-top: 80px; /* Garante que o conteúdo não fique escondido atrás do menu */
+}
+
+/* Seção da grade de preços */
+#precos {
+    padding: 60px 20px;
+    background-color: #f8f9fa;
+}
+
+#precos h2 {
+    font-size: 2.5rem;
+    color: var(--dark-color);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* Container que segura os cards */
+.grade-valores {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Estilo individual de cada card de preço */
+.card-valor {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    flex: 1 1 300px; /* Flexbox para responsividade */
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-valor:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card-valor h3 {
+    font-size: 1.4rem;
+    color: var(--dark-color);
+    margin-bottom: 1rem;
+}
+
+.card-valor .preco {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.card-valor .preco span {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #777;
+}
+
+/* Lista de características */
+.card-valor ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 2rem;
+    text-align: left;
+    color: #555;
+}
+
+.card-valor ul li {
+    margin-bottom: 0.75rem;
+    padding-left: 25px;
+    position: relative;
+}
+
+.card-valor ul li::before {
+    content: '✔'; /* Ícone de check */
+    color: var(--primary-color);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+.btn-selecionar {
+    display: inline-block;
+    background: var(--dark-color);
+    color: var(--white-color);
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    margin-top: auto; /* Empurra o botão para o final do card */
+}
+
+.btn-selecionar:hover {
+    background-color: var(--primary-color);
+}

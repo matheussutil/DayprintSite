@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day Print - Orçamento e Preços</title>
+    <link rel="stylesheet" href="assets/main.css">
+    <link rel="stylesheet" href="assets/orcamento.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="assets/main.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="pagina-orcamento">
+
+    <header id="navbar" class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/img/logo.png" alt="Logo Day Print">
+            </a>
+            <nav>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="orcamento.html">Orçamento</a></li>
+                    <li><a href="atendimento.html">Atendimento</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="precos">
+            <h2>Nossos Preços</h2>
+            <div class="grade-valores">
+
+                <div class="card-valor">
+                    <h3>Impressão por Metro</h3>
+                    <div class="preco">R$69<span>,90 / metro</span></div>
+                    <ul>
+                        <li>Impressão DTF Têxtil</li>
+                        <li>Largura de 58cm</li>
+                        <li>Toque zero e alta elasticidade</li>
+                        <li>Cores vibrantes e duráveis</li>
+                    </ul>
+                    <a href="#orcamento" class="btn-selecionar">Pedir por Metro</a>
+                </div>
+
+                <div class="card-valor">
+                    <h3>Camiseta a Partir de</h3>
+                    <div class="preco">R$29<span>,90 / unidade</span></div>
+                    <ul>
+                        <li>1 Camiseta de Algodão Premium</li>
+                        <li>Estampa inclusa</li>
+                        <li>Estampa em DTF</li>
+                    </ul>
+                    <a href="#orcamento" class="btn-selecionar">Pedir Camiseta Pronta</a>
+                </div>
+
+                <div class="card-valor">
+                    <h3>Grande Volume</h3>
+                    <div class="preco">Consulte<span>-nos</span></div>
+                    <ul>
+                        <li>Projetos acima de 50 peças</li>
+                        <li>Descontos progressivos</li>
+                        <li>Ideal para uniformes e eventos</li>
+                        <li>Atendimento personalizado</li>
+                    </ul>
+                    <a href="#orcamento" class="btn-selecionar">Solicitar Orçamento</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="orcamento">
+            <div class="container">
+                <h2>Peça seu Orçamento Detalhado</h2>
+                <form id="form-orcamento" class="form-orcamento">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Descreva seu projeto (quantidade, tipo de peça, etc.)</label>
+                        <textarea id="mensagem" name="mensagem" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Enviar Pedido via WhatsApp</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="containerF">
+            <div class="copyright">
+                <p>&copy; 2025 Day Print. Todos os direitos reservados.</p>
+            </div>
+            <div class="dadosFooter">
+                <p><i class="fa-solid fa-phone"></i> (47) 99917-3270</p>
+                <p><i class="fa-solid fa-clock"></i>Atendimento: Seg a Sex, das 9h às 18h</p>
+                <p><i class="fa-solid fa-map-location-dot"></i>Localização: Rua Portugal 810 Nações, Balneário Camboriú</p>
+                <p><i class="fa-solid fa-envelope"></i>Gmail: dayprintarte@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
